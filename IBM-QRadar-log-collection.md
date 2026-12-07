@@ -1,4 +1,4 @@
-# IBM QRadar - Firewall Log Collection
+ IBM QRadar - Firewall Log Collection
 
  Overview
 In this lab/lesson from LetsDefend, I explored how firewall logs are ingested into IBM QRadar using Syslog. By default, QRadar listens for incoming syslog traffic, so once a firewall is configured to forward its logs to QRadar's IP address over UDP port 514, QRadar automatically starts collecting them.
@@ -45,3 +45,36 @@ When investigating an alert or verifying log normalization:
 - Syslog Basics: Most network devices forward logs over UDP/514 by default, making quick integration straightforward during SIEM onboarding.
 - Faster Triage: Filtering by `Log Source [indexed]` immediately narrows down noisy SIEM dashboards to relevant firewall traffic.
 - Validation: Checking raw logs alongside parsed fields ensures QRadar's DSM (Device Support Module) is mapping fields accurately for correlation rules.
+
+ IBM QRadar - Windows Log Collection
+
+ Overview
+Collecting Windows event logs into IBM QRadar via the Wincollect Agent (from [LetsDefend](https://app.letsdefend.io/training)).
+
+---
+
+ Steps
+
+1. Generate Auth Token (QRadar)
+   - Go to `Admin -> User Management -> Authorized Services` -> Add.
+   - Set Service Label, Security Profile, and User Role, save, and copy the Authentication Token.
+
+2. Install Wincollect Agent (Windows)
+   - Run the installer, accept the license, enter customer info, choose install path, and select Managed mode.
+   - Enter the Authentication Token, QRadar console host/IP, and port 8413.
+   - Skip log source creation in the wizard (safer via QRadar console), set Machine pool interval, Event Rate Tuning Profile, and Heartbeat address (QRadar IP in All-In-One setups), then click Install and Finish.
+
+<img width="783" height="526" alt="image" src="https://github.com/user-attachments/assets/0b2da0a0-ed93-487a-97a1-9e319c2c9bc8" />
+
+
+3. Create Managed Log Source (QRadar)
+   - Go to `Admin -> Data Sources -> Events -> Log Sources` -> Log Sources (Managed Log Sources) -> + New Log Source.
+   - Select Log Source Type: `Microsoft Windows Security Event Log` -> Protocol: `Wincollect`.
+   - Configure Name, Target Interval Destination, Log Source Identifier, Standard Log Types, Event Types, and Wincollect Agent.
+
+4. Deploy & Verify
+   - Click `Admin -> Deploy Changes`.
+   - Confirm under `Log Sources (Managed Log Sources)` and filter by `LAB-TEST` in Log Activity to verify incoming Windows logs.
+
+   <img width="777" height="198" alt="image" src="https://github.com/user-attachments/assets/c2136730-5fba-4f1d-9873-ee2931c63633"/>
+<img width="1058" height="224" alt="image" src="https://github.com/user-attachments/assets/4154f034-c5ad-47fc-89dd-c8614bfd87a0" />
