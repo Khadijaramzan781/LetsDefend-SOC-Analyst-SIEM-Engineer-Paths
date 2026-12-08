@@ -1,4 +1,4 @@
-🔍 Lab Writeup: SNMP Network Traffic Analysis (`snmp.pcap`)
+Lab Writeup: SNMP Network Traffic Analysis (`snmp.pcap`)
 
 Module: Network Protocol & Traffic Analysis  
 Platform: LetsDefend — SIEM Engineer Career Path  
@@ -7,12 +7,12 @@ Tools Used: Wireshark
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/541dc1ce-4e56-4970-810e-bddadd94729c" />
 
 
- 📋 1. Objective
+1. Objective
 The goal of this lab was to analyze captured SNMP (Simple Network Management Protocol) traffic inside `snmp.pcap` to understand how SNMP operates over UDP, identify insecure configurations (such as cleartext community strings), and extract actionable Indicators of Compromise (IoCs) for SIEM detection engineering.
 
 
 
- 🛠️ 2. Investigation Walkthrough
+ 2. Investigation Walkthrough
 
  Step 1: Protocol Hierarchy & Traffic Overview
  Opened `snmp.pcap` in Wireshark.
@@ -32,7 +32,7 @@ The goal of this lab was to analyze captured SNMP (Simple Network Management Pro
 
 <img width="1348" height="651" alt="image" src="https://github.com/user-attachments/assets/db6e2efd-4894-4e5f-a248-8bd7f0eb5e52" />
 
- 🎯 3. Key Findings & IoCs
+3. Key Findings & IoCs
 
 | Source IP (Manager/Scanner) | `192.168.216.1` |
 | Destination IP (Agent/Target) | `192.168.216.131` |
