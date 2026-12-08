@@ -45,8 +45,11 @@ In this module, I practiced solving a common SIEM engineering challenge: handlin
 
 Screeshots
 <img width="1055" height="422" alt="image" src="https://github.com/user-attachments/assets/88a85675-3059-43a8-869b-493aa92ec981" />
+
 <img width="1224" height="619" alt="image" src="https://github.com/user-attachments/assets/048fb7e0-0674-4118-ad8f-fb42af3119b9" />
+
 <img width="1025" height="412" alt="image" src="https://github.com/user-attachments/assets/1187eba9-8294-4341-a96c-d929b9d5c0dd" />
+
 <img width="1027" height="465" alt="image" src="https://github.com/user-attachments/assets/5b6e47a5-abe8-4bcd-9427-58c8a8aab7c4" />
 
 
