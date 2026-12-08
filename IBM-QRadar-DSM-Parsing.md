@@ -44,6 +44,7 @@ In this module, I practiced solving a common SIEM engineering challenge: handlin
  Takeaway: Custom DSM parsing turns raw, unsearchable log noise into structured telemetry ready for threat hunting and correlation rules.
 
 Screeshots
+
 <img width="1055" height="422" alt="image" src="https://github.com/user-attachments/assets/88a85675-3059-43a8-869b-493aa92ec981" />
 
 <img width="1224" height="619" alt="image" src="https://github.com/user-attachments/assets/048fb7e0-0674-4118-ad8f-fb42af3119b9" />
